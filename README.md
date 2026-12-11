@@ -21,7 +21,7 @@ Backend: Spring Boot, Spring Data JPA, Hibernate
 Databases: PostgreSQL, MySQL
 Distributed Systems: Redis (Pub/Sub), WebSocket
 Cloud: AWS (S3), Azure Blob
-Frontend (Working Knowledge): React, TypeScript
+Frontend (Working Knowledge): React, TypeScript , Nextjs
 
 📌 Highlight Projects
 🔹 Calcfit Tracker (API-First Architecture)
